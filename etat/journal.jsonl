@@ -53,3 +53,4 @@
 {"date": "2026-12-10", "type": "statu_quo", "agent": "vigie", "candidats": 8, "texte": "vigie garde ses réglages : aucun des 8 candidats ne fait mieux de façon fiable."}
 {"date": "2026-12-10", "type": "statu_quo", "agent": "rempart", "candidats": 8, "texte": "rempart garde ses réglages : aucun des 8 candidats ne fait mieux de façon fiable."}
 {"date": "2026-12-15", "type": "ordres", "agent": "contrarien", "ordres": [{"ticker": "SPY", "sens": "vente", "parts": 3.888608, "prix": 688.2257}, {"ticker": "XLP", "sens": "achat", "parts": 30.575487, "prix": 87.944}], "poids_cibles": {"XLP": 0.3333, "SPY": 0.6467}, "rotation_reduite": 0.9019}
+{"date": "2026-12-16", "type": "ordres", "agent": "contrarien", "ordres": [{"ticker": "SPY", "sens": "vente", "parts": 0.459891, "prix": 695.8019}, {"ticker": "XLP", "sens": "achat", "parts": 3.633333, "prix": 87.7639}], "poids_cibles": {"XLP": 0.3333, "SPY": 0.6467}, "rotation_reduite": null}
