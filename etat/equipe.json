@@ -2,7 +2,7 @@
  "version": 1,
  "source_donnees": "yahoo",
  "debut": "2026-10-26",
- "au": "2026-12-23",
+ "au": "2026-12-24",
  "garde_fous_sha": "7b1f7de82875d4df172351a3359bd64f980c774f8d1843c7a393dddaaef129bb",
  "agents": {
   "contrarien": {
@@ -36,14 +36,14 @@
     "rebalance_days": 5
    },
    "portefeuille": {
-    "cash": 185.613964,
+    "cash": 186.194616,
     "positions": {
-     "SPY": 8.23794501,
-     "XLP": 35.1782913
+     "SPY": 8.26437261,
+     "XLP": 35.29114442
     }
    },
    "capital_initial": 10000.0,
-   "unites": 10301.939094143288,
+   "unites": 10334.988054498175,
    "historique": [
     [
      "2026-10-26",
@@ -212,6 +212,10 @@
     [
      "2026-12-23",
      9070.72
+    ],
+    [
+     "2026-12-24",
+     9138.86
     ]
    ],
    "pic": 10123.12005045356,
@@ -249,17 +253,17 @@
     "rebalance_days": 10
    },
    "portefeuille": {
-    "cash": 1556.648144,
+    "cash": 1550.244396,
     "positions": {
-     "XLF": 28.25960319,
-     "XLP": 17.75039201,
-     "XLE": 25.40835576,
-     "XLV": 8.74499253,
-     "VNQ": 16.29498409
+     "XLF": 28.14364393,
+     "XLP": 17.67755581,
+     "XLE": 25.30409619,
+     "XLV": 8.7091087,
+     "VNQ": 16.22811994
     }
    },
    "capital_initial": 10000.0,
-   "unites": 9877.259230483067,
+   "unites": 9836.729304619226,
    "historique": [
     [
      "2026-10-26",
@@ -428,6 +432,10 @@
     [
      "2026-12-23",
      9526.25
+    ],
+    [
+     "2026-12-24",
+     9601.76
     ]
    ],
    "pic": 10084.236176163331,
@@ -466,14 +474,14 @@
     "rebalance_days": 21
    },
    "portefeuille": {
-    "cash": 189.954774,
+    "cash": 187.628071,
     "positions": {
-     "DBC": 106.95236274,
-     "SHY": 76.13037648
+     "DBC": 7.4578415,
+     "SHY": 111.47572144
     }
    },
    "capital_initial": 10000.0,
-   "unites": 9953.936399696016,
+   "unites": 10009.284147418704,
    "historique": [
     [
      "2026-10-26",
@@ -642,13 +650,19 @@
     [
      "2026-12-23",
      9447.47
+    ],
+    [
+     "2026-12-24",
+     9433.39
     ]
    ],
    "pic": 10005.035343503609,
    "en_pause": false,
    "pause_depuis": null,
-   "dernier_reequilibrage": "2026-11-24",
-   "cible_en_cours": null,
+   "dernier_reequilibrage": "2026-12-24",
+   "cible_en_cours": {
+    "SHY": 0.98
+   },
    "dernier_changement": null,
    "generation": 1
   },
@@ -667,17 +681,17 @@
     "rebalance_days": 21
    },
    "portefeuille": {
-    "cash": 189.996443,
+    "cash": 188.847832,
     "positions": {
-     "DBC": 24.06413541,
-     "GLD": 2.14652194,
-     "IEF": 15.24699404,
-     "SPY": 3.88773885,
-     "TLT": 45.72289928
+     "DBC": 24.52998354,
+     "GLD": 2.08821655,
+     "IEF": 15.30263001,
+     "SPY": 3.75130286,
+     "TLT": 46.47166816
     }
    },
    "capital_initial": 10000.0,
-   "unites": 9878.936804429464,
+   "unites": 9833.631778396499,
    "historique": [
     [
      "2026-10-26",
@@ -846,12 +860,16 @@
     [
      "2026-12-23",
      9593.46
+    ],
+    [
+     "2026-12-24",
+     9604.68
     ]
    ],
    "pic": 10008.476720540866,
    "en_pause": false,
    "pause_depuis": null,
-   "dernier_reequilibrage": "2026-11-24",
+   "dernier_reequilibrage": "2026-12-24",
    "cible_en_cours": null,
    "dernier_changement": null,
    "generation": 1
@@ -1029,6 +1047,10 @@
    [
     "2026-12-23",
     38383.53
+   ],
+   [
+    "2026-12-24",
+    38686.12
    ]
   ]
  },
@@ -1202,9 +1224,13 @@
    [
     "2026-12-23",
     37635.2
+   ],
+   [
+    "2026-12-24",
+    37777.03
    ]
   ],
-  "dernier_reequilibrage_capital": "2026-11-24"
+  "dernier_reequilibrage_capital": "2026-12-24"
  },
  "reequilibrage_capital_jours": 21
 }
