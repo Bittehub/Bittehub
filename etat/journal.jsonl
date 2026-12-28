@@ -67,3 +67,4 @@
 {"date": "2026-12-24", "type": "statu_quo", "agent": "navigateur", "candidats": 8, "texte": "navigateur garde ses réglages : aucun des 8 candidats ne fait mieux de façon fiable."}
 {"date": "2026-12-24", "type": "statu_quo", "agent": "vigie", "candidats": 8, "texte": "vigie garde ses réglages : aucun des 8 candidats ne fait mieux de façon fiable."}
 {"date": "2026-12-24", "type": "statu_quo", "agent": "rempart", "candidats": 8, "texte": "rempart garde ses réglages : aucun des 8 candidats ne fait mieux de façon fiable."}
+{"date": "2026-12-28", "type": "ordres", "agent": "vigie", "ordres": [{"ticker": "DBC", "sens": "vente", "parts": 7.457841, "prix": 28.056}, {"ticker": "SHY", "sens": "achat", "parts": 2.565237, "prix": 81.1556}], "poids_cibles": {"SHY": 0.98}, "rotation_reduite": null}
